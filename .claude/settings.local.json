@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:3001)",
+      "Bash(dpkg -l)",
+      "Bash(node -e \"console.log\\(require\\('puppeteer'\\)\\)\")",
+      "Bash(google-chrome --version)",
+      "Bash(google-chrome --headless --disable-gpu --no-sandbox --screenshot=/tmp/portfolio-hero.png --window-size=1440,900 http://localhost:3001)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(xdg-open http://localhost:3000)",
+      "Bash(google-chrome http://localhost:3000)",
+      "Bash(chromium-browser http://localhost:3000)"
+    ]
+  }
+}
